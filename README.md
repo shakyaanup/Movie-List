@@ -1,6 +1,6 @@
 # 🎬 Movie List App
 
-This is the fourth project in my React learning journey. A React-based movie app that lets users search movies from the OMDb API.
+This is the 5th project in my React learning journey. A React-based movie app that lets users search movies from the OMDb API.
 The app shows a dynamic list of movies, allows searching by title.
 
 # 🌟 Features
